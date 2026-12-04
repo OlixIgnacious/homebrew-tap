@@ -1,6 +1,6 @@
 cask "keyholdr" do
-  version "1.7.2"
-  sha256 "1d0a6eb48bff75a965f4333d65b98d70d394df1d3ff6cdddef1568e0aef2f083"
+  version "1.8.0"
+  sha256 "45a235bb9aa4f43822f799df50c451fa3e7f7c4866cf2155b6a49ef96850196f"
 
   url "https://github.com/OlixIgnacious/keyholdr/releases/download/v#{version}/Keyholdr-macOS-v#{version}.zip",
       verified: "github.com/OlixIgnacious/keyholdr/"
